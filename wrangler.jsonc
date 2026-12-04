@@ -1,0 +1,20 @@
+{
+	"$schema": "node_modules/wrangler/config-schema.json",
+	"name": "hoshimikan6490-home-page",
+	// `wrangler pages functions build` が functions/ から生成する Worker
+	"main": "./.wrangler/pages-functions/index.js",
+	// Pages の「設定 > ランタイム」の互換性日付・フラグに合わせること
+	"compatibility_date": "2025-03-06",
+	"assets": {
+		// Vite のビルド出力（Pages の pages_build_output_dir に相当）
+		"directory": "./dist",
+		// functions/ の context.next() が静的アセットを取得するために使用
+		"binding": "ASSETS",
+		// Pages と同様に、存在しないパスでは index.html を返す（404 化は _middleware.js が行う）
+		"not_found_handling": "single-page-application",
+		// Pages では _middleware.js が全リクエスト（/*）で実行されていたため、Worker を先に実行する
+		"run_worker_first": true
+	},
+	// ブランチプレビュー用（個別の設定が不要なため空）
+	"previews": {}
+}

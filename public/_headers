@@ -2,6 +2,9 @@
 
 # すべてのページに基本的なセキュリティヘッダーを適用
 /*
+  # CORS - Pages が静的アセットに自動付与していたヘッダー
+  Access-Control-Allow-Origin: *
+
   # XSS保護 - ブラウザのXSSフィルターを有効化
   X-XSS-Protection: 1; mode=block
   
