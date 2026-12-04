@@ -10,11 +10,11 @@ function Research() {
 				title="研究活動｜Hoshimikan6490"
 				description="Hoshimikan6490の研究活動のページです。"
 				keywords={['Hoshimikan6490', '研究', 'ICN', '情報指向型ネットワーク']}
-				canonical="https://hoshimikan6490.com/research.html"
+				canonical="https://hoshimikan6490.com/research"
 				openGraph={{
 					title: '研究活動｜Hoshimikan6490',
 					description: 'Hoshimikan6490の研究活動のページです。',
-					url: 'https://hoshimikan6490.com/research.html',
+					url: 'https://hoshimikan6490.com/research',
 					image: 'https://hoshimikan6490.com/images/logo.webp',
 					type: 'website',
 					site_name: 'Hoshimikan6490',

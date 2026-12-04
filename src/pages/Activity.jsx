@@ -114,12 +114,12 @@ function Activity() {
 				title="執筆した記事や作成した動画｜Hoshimikan6490"
 				description="Hoshimikan6490が執筆した記事や作成した動画、大学や委員会での活動をまとめています。"
 				keywords={['Hoshimikan6490', '活動', '記事', '動画', 'note', 'YouTube']}
-				canonical="https://hoshimikan6490.com/activity.html"
+				canonical="https://hoshimikan6490.com/activity"
 				openGraph={{
 					title: '執筆した記事や作成した動画｜Hoshimikan6490',
 					description:
 						'Hoshimikan6490が執筆した記事や作成した動画、大学や委員会での活動をまとめています。',
-					url: 'https://hoshimikan6490.com/activity.html',
+					url: 'https://hoshimikan6490.com/activity',
 					image: 'https://hoshimikan6490.com/images/logo.webp',
 					type: 'website',
 					site_name: 'Hoshimikan6490',

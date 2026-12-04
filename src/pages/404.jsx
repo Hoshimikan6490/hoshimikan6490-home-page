@@ -1,8 +1,14 @@
+import Seo from '../components/tags/Seo';
 import SiteHeader from '../components/layout/SiteHeader';
 
 function NotFound() {
 	return (
 		<>
+			<Seo
+				title="404 Not Found｜Hoshimikan6490"
+				additionalMetaTags={[{ name: 'robots', content: 'noindex' }]}
+			/>
+
 			<SiteHeader />
 
 			<main>

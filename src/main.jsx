@@ -2,19 +2,15 @@ import ReactDOM from 'react-dom/client';
 
 import './styles/style.css';
 
-import Home from './pages/Home';
-import Activity from './pages/Activity';
-import Research from './pages/Research';
-import NotFound from './pages/404';
+import { routes, NotFound } from './routes';
 
-const routes = {
-	'/': Home,
-	'/activity': Activity,
-	'/research': Research,
-};
-
-const pathname = window.location.pathname;
+const pathname = window.location.pathname.replace(/(.)\/$/, '$1');
 
 const Component = routes[pathname] || NotFound;
 
-ReactDOM.createRoot(document.getElementById('root')).render(<Component />);
+// ビルド時に <head> へ書き出した title / meta 等は、React が改めて head に描画するので取り除く
+document.querySelectorAll('[data-prerender]').forEach((el) => el.remove());
+
+const root = document.getElementById('root');
+root.replaceChildren();
+ReactDOM.createRoot(root).render(<Component />);

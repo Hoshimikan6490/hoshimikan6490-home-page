@@ -1,19 +1,15 @@
 {
 	"$schema": "node_modules/wrangler/config-schema.json",
 	"name": "hoshimikan6490-home-page",
-	// `wrangler pages functions build` が functions/ から生成する Worker
-	"main": "./.wrangler/pages-functions/index.js",
-	// Pages の「設定 > ランタイム」の互換性日付・フラグに合わせること
 	"compatibility_date": "2025-03-06",
+	// Worker スクリプトなし（静的アセットのみ）。リクエストは Worker の無料枠を消費しない
 	"assets": {
-		// Vite のビルド出力（Pages の pages_build_output_dir に相当）
+		// Vite のビルド出力 + scripts/prerender.mjs が書き出した各ページの HTML
 		"directory": "./dist",
-		// functions/ の context.next() が静的アセットを取得するために使用
-		"binding": "ASSETS",
-		// Pages と同様に、存在しないパスでは index.html を返す（404 化は _middleware.js が行う）
-		"not_found_handling": "single-page-application",
-		// Pages では _middleware.js が全リクエスト（/*）で実行されていたため、Worker を先に実行する
-		"run_worker_first": true,
+		// /activity -> activity.html で配信し、/activity.html は /activity へリダイレクト
+		"html_handling": "auto-trailing-slash",
+		// 存在しないパスは dist/404.html を 404 ステータスで返す
+		"not_found_handling": "404-page",
 	},
 	"vars": {
 		"NODE_VERSION": "24.23.0",

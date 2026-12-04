@@ -8,8 +8,7 @@
 	"main": "index.js",
 	"scripts": {
 		"dev": "vite",
-		"build": "vite build && npm run build:worker",
-		"build:worker": "wrangler pages functions build --outdir ./.wrangler/pages-functions --compatibility-date 2025-03-06",
+		"build": "vite build && node scripts/prerender.mjs",
 		"preview": "npm run build && wrangler dev",
 		"deploy": "npm run build && wrangler deploy"
 	},
