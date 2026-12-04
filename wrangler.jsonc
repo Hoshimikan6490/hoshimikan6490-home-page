@@ -13,8 +13,11 @@
 		// Pages と同様に、存在しないパスでは index.html を返す（404 化は _middleware.js が行う）
 		"not_found_handling": "single-page-application",
 		// Pages では _middleware.js が全リクエスト（/*）で実行されていたため、Worker を先に実行する
-		"run_worker_first": true
+		"run_worker_first": true,
+	},
+	"vars": {
+		"NODE_VERSION": "24.23.0",
 	},
 	// ブランチプレビュー用（個別の設定が不要なため空）
-	"previews": {}
+	"previews": {},
 }
