@@ -15,7 +15,7 @@ function Research() {
 					title: '研究活動｜Hoshimikan6490',
 					description: 'Hoshimikan6490の研究活動のページです。',
 					url: 'https://hoshimikan6490.com/research',
-					image: 'https://hoshimikan6490.com/images/logo.webp',
+					image: 'https://hoshimikan6490.com/logo.webp',
 					type: 'website',
 					site_name: 'Hoshimikan6490',
 				}}
@@ -25,7 +25,7 @@ function Research() {
 					creator: 'Hoshimikan6490🌟🍊',
 					title: '研究活動｜Hoshimikan6490',
 					description: 'Hoshimikan6490の研究活動のページです。',
-					image: 'https://hoshimikan6490.com/images/logo.webp',
+					image: 'https://hoshimikan6490.com/logo.webp',
 				}}
 			/>
 			<SiteHeader />

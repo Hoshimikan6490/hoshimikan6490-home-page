@@ -12,6 +12,10 @@
 				{
 					"href": "https://hoshimikan6490.com/docs/api",
 					"type": "text/html"
+				},
+				{
+					"href": "https://hoshimikan6490.com/docs/api.md",
+					"type": "text/markdown"
 				}
 			],
 			"status": [

@@ -120,7 +120,7 @@ function Activity() {
 					description:
 						'Hoshimikan6490が執筆した記事や作成した動画、大学や委員会での活動をまとめています。',
 					url: 'https://hoshimikan6490.com/activity',
-					image: 'https://hoshimikan6490.com/images/logo.webp',
+					image: 'https://hoshimikan6490.com/logo.webp',
 					type: 'website',
 					site_name: 'Hoshimikan6490',
 				}}
@@ -131,7 +131,7 @@ function Activity() {
 					title: '執筆した記事や作成した動画｜Hoshimikan6490',
 					description:
 						'Hoshimikan6490が執筆した記事や作成した動画、大学や委員会での活動をまとめています。',
-					image: 'https://hoshimikan6490.com/images/logo.webp',
+					image: 'https://hoshimikan6490.com/logo.webp',
 				}}
 			/>
 			<SiteHeader />

@@ -10,7 +10,25 @@
 			"get": {
 				"summary": "Homepage",
 				"responses": {
-					"200": { "description": "HTML homepage" }
+					"200": {
+						"description": "HTML",
+						"content": {
+							"text/html": {}
+						}
+					}
+				}
+			}
+		},
+		"/index.md": {
+			"get": {
+				"summary": "Homepage (Markdown)",
+				"responses": {
+					"200": {
+						"description": "Markdown",
+						"content": {
+							"text/markdown": {}
+						}
+					}
 				}
 			}
 		},
@@ -18,7 +36,25 @@
 			"get": {
 				"summary": "Activity page",
 				"responses": {
-					"200": { "description": "HTML activity page" }
+					"200": {
+						"description": "HTML",
+						"content": {
+							"text/html": {}
+						}
+					}
+				}
+			}
+		},
+		"/activity.md": {
+			"get": {
+				"summary": "Activity page (Markdown)",
+				"responses": {
+					"200": {
+						"description": "Markdown",
+						"content": {
+							"text/markdown": {}
+						}
+					}
 				}
 			}
 		},
@@ -26,7 +62,25 @@
 			"get": {
 				"summary": "Research page",
 				"responses": {
-					"200": { "description": "HTML research page" }
+					"200": {
+						"description": "HTML",
+						"content": {
+							"text/html": {}
+						}
+					}
+				}
+			}
+		},
+		"/research.md": {
+			"get": {
+				"summary": "Research page (Markdown)",
+				"responses": {
+					"200": {
+						"description": "Markdown",
+						"content": {
+							"text/markdown": {}
+						}
+					}
 				}
 			}
 		},
@@ -34,15 +88,51 @@
 			"get": {
 				"summary": "API documentation",
 				"responses": {
-					"200": { "description": "Documentation page" }
+					"200": {
+						"description": "HTML",
+						"content": {
+							"text/html": {}
+						}
+					}
+				}
+			}
+		},
+		"/docs/api.md": {
+			"get": {
+				"summary": "API documentation (Markdown)",
+				"responses": {
+					"200": {
+						"description": "Markdown",
+						"content": {
+							"text/markdown": {}
+						}
+					}
+				}
+			}
+		},
+		"/llms.txt": {
+			"get": {
+				"summary": "llms.txt index of Markdown pages",
+				"responses": {
+					"200": {
+						"description": "Plain text",
+						"content": {
+							"text/plain": {}
+						}
+					}
 				}
 			}
 		},
 		"/.well-known/api-catalog": {
 			"get": {
-				"summary": "API catalog",
+				"summary": "API catalog (RFC 9727)",
 				"responses": {
-					"200": { "description": "Linkset JSON" }
+					"200": {
+						"description": "Linkset JSON",
+						"content": {
+							"application/linkset+json": {}
+						}
+					}
 				}
 			}
 		},
@@ -50,7 +140,12 @@
 			"get": {
 				"summary": "Health check",
 				"responses": {
-					"200": { "description": "Service status" }
+					"200": {
+						"description": "Service status",
+						"content": {
+							"application/json": {}
+						}
+					}
 				}
 			}
 		}

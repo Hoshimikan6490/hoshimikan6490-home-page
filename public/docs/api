@@ -5,8 +5,9 @@
 		<meta name="viewport" content="width=device-width, initial-scale=1" />
 		<link rel="icon" href="/favicon.ico" />
 		<link rel="apple-touch-icon" href="/favicon.ico" />
-		<link rel="stylesheet" href="/style.css" type="text/css" />
 		<title>API ドキュメント｜Hoshimikan6490</title>
+		<link rel="alternate" type="text/markdown" href="/docs/api.md" />
+		<script src="/agent-tools.js" defer></script>
 	</head>
 	<body>
 		<main>
@@ -21,21 +22,21 @@
 					<li><a href="/openapi.json">OpenAPI 定義</a></li>
 					<li><a href="/healthz">ヘルスチェック</a></li>
 					<li>
-						<a href="/.well-known/openid-configuration">OIDC ディスカバリ</a>
-					</li>
-					<li>
-						<a href="/.well-known/oauth-protected-resource"
-							>OAuth 保護リソース</a
-						>
-					</li>
-					<li>
-						<a href="/.well-known/mcp/server-card.json">MCP サーバーカード</a>
-					</li>
-					<li>
 						<a href="/.well-known/agent-skills/index.json"
 							>Agent Skills インデックス</a
 						>
 					</li>
+				</ul>
+				<h2>Markdown 版</h2>
+				<p>
+					各ページの Markdown 版を静的ファイルとして公開しています。一覧は
+					<a href="/llms.txt">/llms.txt</a> を参照してください。
+				</p>
+				<ul>
+					<li><a href="/index.md">/index.md</a></li>
+					<li><a href="/activity.md">/activity.md</a></li>
+					<li><a href="/research.md">/research.md</a></li>
+					<li><a href="/docs/api.md">/docs/api.md</a></li>
 				</ul>
 				<p><a href="/">ホームに戻る</a></p>
 			</div>

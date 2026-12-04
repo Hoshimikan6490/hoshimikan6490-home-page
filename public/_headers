@@ -24,23 +24,18 @@
 /*.html
   Cache-Control: no-cache, must-revalidate
 
+# エージェント向けディスカバリ（RFC 8288 Link ヘッダー）と各ページの Markdown 版の案内
 /
-  Link: </.well-known/api-catalog>; rel="api-catalog", </docs/api>; rel="service-doc", </openapi.json>; rel="service-desc", </.well-known/oauth-protected-resource>; rel="describedby"
+  Link: </.well-known/api-catalog>; rel="api-catalog", </docs/api>; rel="service-doc", </openapi.json>; rel="service-desc", </index.md>; rel="alternate"; type="text/markdown"
 
-/index.html
-  Link: </.well-known/api-catalog>; rel="api-catalog", </docs/api>; rel="service-doc", </openapi.json>; rel="service-desc", </.well-known/oauth-protected-resource>; rel="describedby"
+/activity
+  Link: </activity.md>; rel="alternate"; type="text/markdown"
+
+/research
+  Link: </research.md>; rel="alternate"; type="text/markdown"
 
 /.well-known/api-catalog
-  Content-Type: application/linkset+json; charset=utf-8
-
-/.well-known/openid-configuration
-  Content-Type: application/json; charset=utf-8
-
-/.well-known/oauth-protected-resource
-  Content-Type: application/json; charset=utf-8
-
-/.well-known/mcp/server-card.json
-  Content-Type: application/json; charset=utf-8
+  Content-Type: application/linkset+json; profile="https://www.rfc-editor.org/info/rfc9727"; charset=utf-8
 
 /.well-known/agent-skills/index.json
   Content-Type: application/json; charset=utf-8
@@ -50,6 +45,23 @@
 
 /docs/api
   Content-Type: text/html; charset=utf-8
+  Link: </docs/api.md>; rel="alternate"; type="text/markdown"
+
+# 各ページの Markdown 版（静的ファイル）
+/index.md
+  Content-Type: text/markdown; charset=utf-8
+
+/activity.md
+  Content-Type: text/markdown; charset=utf-8
+
+/research.md
+  Content-Type: text/markdown; charset=utf-8
+
+/docs/api.md
+  Content-Type: text/markdown; charset=utf-8
+
+/llms.txt
+  Content-Type: text/plain; charset=utf-8
 
 /openapi.json
   Content-Type: application/json; charset=utf-8
@@ -64,6 +76,19 @@
 # JavaScriptファイルのキャッシュ設定 - 1日間キャッシュ
 /*.js
   Cache-Control: public, max-age=86400
+
+# 画像は AI に利用させない（noimageai は一部の AI クローラーが解釈する非標準の指示）
+/*.webp
+  X-Robots-Tag: noimageai
+
+/*.png
+  X-Robots-Tag: noimageai
+
+/*.svg
+  X-Robots-Tag: noimageai
+
+/*.ico
+  X-Robots-Tag: noimageai
 
 # 静的アセット用のキャッシュ設定
 /images/*

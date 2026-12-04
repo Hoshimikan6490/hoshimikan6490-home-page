@@ -1,0 +1,12 @@
+# Hoshimikan6490
+
+> Hoshimikan6490 の個人サイト。プロフィール、活動、作成物を案内しています。
+
+## Pages
+- [ホーム](https://hoshimikan6490.com/index.md): プロフィールと主要ページの案内
+- [執筆した記事や作成した動画](https://hoshimikan6490.com/activity.md): 執筆記事・動画・活動実績の一覧
+- [研究活動](https://hoshimikan6490.com/research.md): 研究室と研究に関する自己紹介
+
+## Docs
+- [API ドキュメント](https://hoshimikan6490.com/docs/api.md): エージェント向けの発見用メタデータ
+- [OpenAPI 定義](https://hoshimikan6490.com/openapi.json)

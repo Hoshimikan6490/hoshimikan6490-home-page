@@ -222,7 +222,7 @@ function Home() {
 					description:
 						'Hoshimikan6490の個人サイト。プロフィール、活動、作成物、連絡先をまとめたポートフォリオです。',
 					url: 'https://hoshimikan6490.com/',
-					image: 'https://hoshimikan6490.com/images/logo.webp',
+					image: 'https://hoshimikan6490.com/logo.webp',
 					type: 'website',
 					site_name: 'Hoshimikan6490',
 				}}
@@ -233,7 +233,7 @@ function Home() {
 					title: 'ホーム｜Hoshimikan6490',
 					description:
 						'Hoshimikan6490の個人サイト。プロフィール、活動、作成物、連絡先をまとめたポートフォリオです。',
-					image: 'https://hoshimikan6490.com/images/logo.webp',
+					image: 'https://hoshimikan6490.com/logo.webp',
 				}}
 			/>
 			<SiteHeader logoProps={{ loading: 'eager', fetchPriority: 'high' }} />
