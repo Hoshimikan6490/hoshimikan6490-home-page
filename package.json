@@ -16,15 +16,15 @@
 		"@vitejs/plugin-react": "^6.3.1",
 		"react": "^19.3.1",
 		"react-dom": "^19.3.1",
-		"vite": "^8.4.1"
+		"vite": "^8.4.3"
 	},
 	"devDependencies": {
 		"@types/react": "^19.3.3",
 		"node-html-markdown": "^2.0.0",
-		"wrangler": "^4.171.0"
+		"wrangler": "^4.173.1"
 	},
 	"allowScripts": {
 		"esbuild@0.28.2": true,
-		"workerd@1.20261201.1": true
+		"workerd@1.20261208.1": true
 	}
 }
