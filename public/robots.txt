@@ -9,6 +9,7 @@
 User-agent: *
 Content-Signal: search=yes, ai-input=yes, ai-train=yes
 Allow: /
+Disallow: /cdn-cgi/
 
 # AI クローラー・AI 用トークン: 文章は許可、画像は不許可
 User-agent: GPTBot
@@ -29,6 +30,7 @@ User-agent: Amazonbot
 User-agent: cohere-ai
 Content-Signal: search=yes, ai-input=yes, ai-train=yes
 Allow: /
+Disallow: /cdn-cgi/
 Disallow: /*.webp$
 Disallow: /*.png$
 Disallow: /*.jpg$
