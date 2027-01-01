@@ -2,6 +2,7 @@
 	"$schema": "node_modules/wrangler/config-schema.json",
 	"name": "hoshimikan6490-home-page",
 	"compatibility_date": "2025-03-06",
+	"workers_dev": false,
 	// Worker スクリプトなし（静的アセットのみ）。リクエストは Worker の無料枠を消費しない
 	"assets": {
 		// Vite のビルド出力 + scripts/prerender.mjs が書き出した各ページの HTML
